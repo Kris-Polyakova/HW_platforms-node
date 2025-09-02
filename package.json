@@ -1,0 +1,23 @@
+{
+  "name": "hw_platforms-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kris-Polyakova/HW_platforms-node.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kris-Polyakova/HW_platforms-node/issues"
+  },
+  "homepage": "https://github.com/Kris-Polyakova/HW_platforms-node#readme",
+  "dependencies": {
+    "@kris-polyakova/platforms-hw": "^1.0.0"
+  }
+}
